@@ -18,7 +18,7 @@ gpd = {} # global_parameters_dictionary
 # the error of the desired quanitites is lower than a number. Think
 # of this as a percentage, so 0.01 is 1%. This is simple gaussian error, so
 # more runs with the same standard deviation lowers the error
-gpd["error_max"]     = {"value": 0.1,
+gpd["error_max"]     = {"value": 0.04,
                         "tfunc": float,
                         "desc" : "error cutoff for each point",
                         "flags": ["error", "max_error"]}
@@ -27,9 +27,9 @@ gpd["run_min"]       = {"value": 2,
                         "tfunc": int,
                         "desc" : "minimum runs for each point",
                         "flags": ["run_min", "runs", "nruns"]}
-gpd["run_max"]       = {"value": 10,
+gpd["run_max"]       = {"value": 50,
                         "tfunc": int,
-                        "desc" : "error out after this many runs on a point",
+                        "desc" : "stop collection at this many runs on a point",
                         "flags": ["run_max", "runmax"]}
 gpd["run_preamble"]  = {"value": None,
                         "tfunc": str,

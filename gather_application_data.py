@@ -149,10 +149,10 @@ if __name__ == "__main__":
     
     requested_params = {} # currently for heat3d 1 node
     # requested_params["Ns"] = pdcutils.generate_log_scale_stepped_array(1e3,1e4,1.2)
-    requested_params["Ns"] = [i for i in range(5000, 50001, 5000)]
-    requested_params["ks"] = [i for i in range(5000, 50001, 5000)]
+    requested_params["Ns"] = [i for i in range(2000, 5001, 2000)]
+    requested_params["ks"] = [i for i in range(5000, 5001, 5000)]
     # requested_params["codes"] = ["original", "ompb", "omps", "ompd", "norm"]
-    requested_params["codes"] = ["dplasma"]
+    requested_params["codes"] = ["polars", "syrk_base", "dplasma"]
     # requested_params["codes"] = ["dplasma", "polars", "syrk_base"]
     requested_params["data"] = ["synthetic"]
     # requested_params["iterations"] = [500]
